@@ -108,7 +108,7 @@ const projectsData = [
     image: '/projects/2048-neon-preview.png',
     github: 'https://github.com/Siddarthva',
     live: 'https://2048-game-umber-six.vercel.app/',
-    status: '',
+    status: 'Prototype',
     creator: 'Siddarth V A',
   }
 ];

@@ -10,11 +10,21 @@
 }
 
 .navbar.scrolled {
-  background: var(--glass-bg);
-  backdrop-filter: blur(14px);
+  background: rgba(24, 31, 26, 0.75);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
   padding: 0.9rem 0;
-  border-bottom: 1px solid var(--border);
-  box-shadow: var(--shadow-sm);
+  border-bottom: 1px solid rgba(78, 123, 99, 0.15);
+  box-shadow: 0 1px 0 rgba(78, 123, 99, 0.08);
+}
+
+[data-theme="light"] .navbar.scrolled {
+  background: rgba(238, 241, 238, 0.80);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border-bottom: 1px solid rgba(120, 134, 107, 0.15);
+  box-shadow: 0 1px 0 rgba(120, 134, 107, 0.08),
+              0 4px 24px rgba(120, 134, 107, 0.06);
 }
 
 .nav-container {
@@ -36,10 +46,7 @@
 }
 
 .logo-accent {
-  background: var(--gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--accent);
 }
 
 .nav-menu {
@@ -70,11 +77,16 @@
 }
 
 .nav-menu li button:hover {
-  color: var(--accent);
+  color: #6aab85;
+}
+
+[data-theme="light"] .nav-menu li button:hover {
+  color: #4a5e4b;
 }
 
 .nav-menu li button:hover::after {
   width: 100%;
+  background: #4e7b63;
 }
 
 .nav-actions {
@@ -100,6 +112,7 @@
 .theme-toggle:hover {
   color: var(--accent);
   border-color: var(--accent);
+  background: rgba(78, 123, 99, 0.1);
   transform: rotate(20deg);
 }
 

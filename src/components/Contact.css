@@ -125,10 +125,10 @@
 .form-status {
   margin-top: 1rem;
   padding: 0.9rem;
-  background: rgba(52, 211, 153, 0.1);
-  border: 1px solid var(--accent-2);
+  background: var(--accent-muted);
+  border: 1px solid var(--accent);
   border-radius: 10px;
-  color: var(--accent-2);
+  color: var(--accent);
   text-align: center;
   font-weight: 500;
   font-size: 0.9rem;

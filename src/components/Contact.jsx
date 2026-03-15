@@ -107,7 +107,7 @@ const Contact = () => {
       </div>
 
       <footer className="footer font-accent">
-        <p>&copy; 2024 Siddarth V Acharya. All rights reserved.</p>
+        <p>&copy; 2026 Siddarth V Acharya. All rights reserved.</p>
       </footer>
     </section >
   );

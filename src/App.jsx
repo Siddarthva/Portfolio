@@ -17,6 +17,10 @@ function App() {
   return (
     <div className="App">
       <div className="scroll-progress" style={{ width: `${scrollProgress}%` }} />
+      <div className="ambient-left"></div>
+      <div className="ambient-right"></div>
+      <div className="ambient-hero"></div>
+      <div className="ambient-top"></div>
       <Navbar />
       <Hero />
       <About />

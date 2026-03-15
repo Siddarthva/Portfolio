@@ -30,7 +30,7 @@
   width: 100%;
   background: var(--gradient);
   border-radius: 2px;
-  box-shadow: 0 0 8px rgba(129, 140, 248, 0.4);
+  box-shadow: 0 0 8px rgba(78, 123, 99, 0.4);
   will-change: height;
 }
 
@@ -46,8 +46,8 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: var(--accent-muted);
-  border: 2px solid var(--accent);
+  background: var(--pill-bg);
+  border: 2px solid var(--border);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -110,7 +110,7 @@
 }
 
 .edu-cgpa {
-  color: var(--accent-2);
+  color: var(--accent);
 }
 
 @media (max-width: 768px) {

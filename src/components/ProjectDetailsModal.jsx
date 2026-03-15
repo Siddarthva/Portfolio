@@ -27,18 +27,24 @@ const modalVariants = {
 const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
   const contentRef = useRef(null);
 
-  // Close on Escape key
+  // Close on Escape key and handle scroll lock
   useEffect(() => {
     if (!isOpen) return;
+    
     const handleKey = (e) => {
       if (e.key === 'Escape') onClose();
     };
+    
     window.addEventListener('keydown', handleKey);
-    // Prevent body scroll
+    
+    // Prevent body scroll and stop Lenis if present
     document.body.style.overflow = 'hidden';
+    if (window.__lenis) window.__lenis.stop();
+    
     return () => {
       window.removeEventListener('keydown', handleKey);
       document.body.style.overflow = '';
+      if (window.__lenis) window.__lenis.start();
     };
   }, [isOpen, onClose]);
 
@@ -73,7 +79,7 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
               <FaTimes />
             </button>
 
-            <div className="modal-content" ref={contentRef}>
+            <div className="modal-content" ref={contentRef} data-lenis-prevent>
               {/* Hero image */}
               <div className="modal-hero">
                 {project.image ? (
