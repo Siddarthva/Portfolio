@@ -39,7 +39,6 @@ const Education = () => {
               <h4 className="edu-institution">Sahyadri College of Engineering and Management</h4>
               <div className="edu-meta font-accent">
                 <span><FaCalendarAlt /> 2023 – 2027</span>
-                <span className="edu-cgpa">CGPA: 8.0 / 10</span>
               </div>
             </div>
           </Reveal>
