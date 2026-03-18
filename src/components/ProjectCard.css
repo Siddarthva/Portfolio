@@ -3,8 +3,8 @@
 .pcard {
   position: relative;
   border-radius: 16px;
-  background: linear-gradient(145deg, #243028 0%, #1e2820 100%);
-  border: 1px solid #2e3d33;
+  background: #0a0a0a;
+  border: 1px solid #ffffff08;
   overflow: hidden;
   cursor: pointer;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
@@ -12,25 +12,23 @@
 }
 
 [data-theme="light"] .pcard {
-  background: linear-gradient(145deg, #dde6de 0%, #d4dfd5 100%);
-  border: 1px solid rgba(120, 134, 107, 0.2);
+  background: #0a0a0a;
+  border: 1px solid #ffffff08;
   box-shadow:
-    0 4px 20px rgba(74, 94, 75, 0.10),
-    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    0 4px 20px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 #ffffff08;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s;
 }
 
 .pcard:hover {
   transform: translateY(-4px);
-  border-color: rgba(78, 123, 99, 0.5);
-  box-shadow:
-    var(--shadow-md),
-    0 0 30px var(--accent-muted);
+  border-color: #ffffff14;
+  box-shadow: 0 8px 32px #00000080;
 }
 
 [data-theme="light"] .pcard:hover {
-  border-color: rgba(120, 134, 107, 0.45);
-  box-shadow: 0 12px 36px rgba(74, 94, 75, 0.16);
+  border-color: #ffffff14;
+  box-shadow: 0 8px 32px #00000080;
 }
 
 /* ── Image ── */
@@ -65,12 +63,12 @@
 .pcard-img-icon {
   font-size: 3rem;
   font-weight: 700;
-  color: rgba(78, 123, 99, 0.2);
+  color: #3d4a5c;
   opacity: 1;
 }
 
 [data-theme="light"] .pcard-img-icon {
-  color: rgba(120, 134, 107, 0.18);
+  color: #3d4a5c;
 }
 
 /* Hover overlay */
@@ -94,7 +92,7 @@
   font-weight: 600;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: #fff;
+  color: #f0f4ff;
   padding: 0.4rem 1rem;
   border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 6px;
@@ -117,11 +115,11 @@
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #6aab85;
+  color: #00c853;
 }
 
 [data-theme="light"] .pcard-status {
-  color: #78866B;
+  color: #00c853;
   font-weight: 600;
 }
 
@@ -158,22 +156,22 @@
   padding: 0.25rem 0.65rem;
   font-size: 0.72rem;
   font-weight: 500;
-  color: #6aab85;
-  background: rgba(78, 123, 99, 0.1);
-  border: 1px solid rgba(78, 123, 99, 0.2);
+  color: #8892a4;
+  background: #111111;
+  border: 1px solid #ffffff10;
   border-radius: 16px;
   transition: all 0.2s ease;
 }
 
 [data-theme="light"] .pcard-tag {
-  background: rgba(255, 255, 255, 0.6);
-  border: 1px solid rgba(120, 134, 107, 0.2);
-  color: #687169;
+  background: #111111;
+  border: 1px solid #ffffff10;
+  color: #8892a4;
 }
 
 .pcard:hover .pcard-tag {
-  background: rgba(78, 123, 99, 0.15);
-  border-color: rgba(78, 123, 99, 0.3);
+  background: #111111;
+  border-color: #ffffff10;
 }
 
 .pcard-tag-more {
@@ -204,7 +202,7 @@
 }
 
 .pcard-link:hover {
-  color: #fff;
+  color: #000000;
   background: var(--accent);
   border-color: var(--accent);
   transform: translateY(-1px);

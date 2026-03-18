@@ -21,7 +21,7 @@
   border-radius: 20px;
   background: var(--bg-card);
   border: 1px solid var(--border);
-  box-shadow: var(--shadow-lg), 0 0 60px rgba(129, 140, 248, 0.08);
+  box-shadow: var(--shadow-lg), 0 0 60px #00000080;
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -47,7 +47,7 @@
 }
 
 .modal-close:hover {
-  color: #fff;
+  color: #000000;
   background: var(--accent);
   border-color: var(--accent);
 }
@@ -214,14 +214,14 @@
 
 .modal-btn-outline:hover {
   background: var(--accent);
-  color: #fff;
+  color: #000000;
   border-color: var(--accent);
   transform: translateY(-2px);
   box-shadow: var(--shadow-accent);
 }
 
 .modal-btn-primary {
-  color: #fff;
+  color: #000000;
   background: var(--gradient);
   border: none;
 }

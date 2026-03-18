@@ -101,8 +101,8 @@
 .form-row textarea {
   width: 100%;
   padding: 0.9rem 1rem;
-  background: var(--bg-primary);
-  border: 1px solid var(--border);
+  background: #0a0a0a;
+  border: 1px solid #ffffff10;
   border-radius: 10px;
   color: var(--text-primary);
   font-family: inherit;
@@ -113,8 +113,13 @@
 .form-row input:focus,
 .form-row textarea:focus {
   outline: none;
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-muted);
+  border-color: #00c853;
+  box-shadow: 0 0 0 3px #00c85315;
+}
+
+.form-row input::placeholder,
+.form-row textarea::placeholder {
+  color: #3d4a5c;
 }
 
 .form-row textarea {

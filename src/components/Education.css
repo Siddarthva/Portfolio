@@ -1,11 +1,73 @@
 .education {
   padding: 120px 0;
   background: var(--bg-elevated);
+  /* AMOLED override for a premium look (local to this section) */
+  --edu-bg: #000000;
+  --edu-elev: #080808;
+  --edu-card: #0a0a0a;
+  --edu-border: #ffffff08;
+  --edu-accent: #00c853;
+  --edu-accent-2: #00e676;
+  --edu-gradient: linear-gradient(135deg, #00c853 0%, #00e676 100%);
+  --edu-pill: #00c85315;
+  background: linear-gradient(180deg, var(--edu-bg), var(--edu-elev));
 }
 
 .edu-header {
   text-align: center;
   margin-bottom: 4rem;
+}
+
+/* Step-by-step guide (top) */
+.step-guide {
+  max-width: 1000px;
+  margin: 0 auto 2.5rem auto;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #0a0a0a, #080808);
+  border: 1px solid #ffffff08;
+  box-shadow: 0 8px 32px #00000080;
+}
+
+.steps-row {
+  display: flex;
+  gap: 1rem;
+  align-items: stretch;
+  justify-content: space-between;
+}
+
+.step {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  background: #0d0d0d;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #ffffff08;
+  flex: 1 1 0;
+}
+
+.step-icon {
+  min-width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--edu-gradient);
+  color: #000000;
+  font-weight: 700;
+  box-shadow: 0 0 16px #00c85320;
+}
+
+.step-body h5 {
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.step-body p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
 }
 
 .timeline {
@@ -22,15 +84,15 @@
   top: 0;
   bottom: 0;
   width: 2px;
-  background: var(--border);
+  background: var(--edu-border);
   border-radius: 2px;
 }
 
 .timeline-progress {
   width: 100%;
-  background: var(--gradient);
+  background: var(--edu-gradient);
   border-radius: 2px;
-  box-shadow: 0 0 8px rgba(78, 123, 99, 0.4);
+  box-shadow: 0 0 8px #00c85366;
   will-change: height;
 }
 
@@ -46,18 +108,23 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: var(--pill-bg);
-  border: 2px solid var(--border);
+  background: #00c853;
+  border: 2px solid #00c853;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--accent);
+  color: #000000;
   font-size: 1rem;
   z-index: 1;
+  box-shadow: 0 0 8px #00c85366;
 }
 
 .timeline-card {
   padding: 2.5rem;
+  background: #0a0a0a;
+  border-radius: 12px;
+  border: 1px solid #ffffff08;
+  box-shadow: 0 8px 32px #00000080;
 }
 
 .edu-top {
@@ -78,8 +145,8 @@
   font-size: 0.7rem;
   font-weight: 600;
   padding: 0.3rem 0.9rem;
-  background: var(--accent-muted);
-  color: var(--accent);
+  background: #00c85315;
+  color: var(--edu-accent);
   border-radius: 20px;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -100,7 +167,7 @@
   align-items: center;
   font-size: 0.95rem;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--edu-accent);
 }
 
 .edu-meta span {
