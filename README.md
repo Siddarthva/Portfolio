@@ -1,158 +1,110 @@
 <div align="center">
 
-<img src="src/assets/logo.png" width="64px" style="border-radius:16px"/>
+<img src="src/assets/logo.png" width="56px" style="border-radius:12px"/>
 
 <br/><br/>
 
-<h1>Siddarth V Acharya</h1>
+# Siddarth V Acharya
 
-<p>
-  <i>Computer Science (AI & ML) · Software Engineer · ML Enthusiast</i>
-</p>
+<p style="color:#888">CS (AI & ML) · Full-Stack Engineer · ML Practitioner</p>
 
 <br/>
 
-<a href="https://your-portfolio-link.com">
-  <img src="https://img.shields.io/badge/Live-Demo-00FF88?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
-</a>
-&nbsp;
-<a href="https://linkedin.com/in/siddarth-v-acharya-a72247293">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://github.com/Siddarthva">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-00C55E?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-roan-nu-23.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Siddarth_V_Acharya-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/siddarth-v-acharya-a72247293)
+[![GitHub](https://img.shields.io/badge/GitHub-Siddarthva-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Siddarthva)
+[![LeetCode](https://img.shields.io/badge/LeetCode-200%2B_Solved-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/sidarthvacharyaa/)
 
-<br/><br/>
+<br/>
 
-<img src="src/assets/preview.png" width="100%" style="border-radius:12px"/>
+<img src="src/assets/preview.png" width="100%" style="border-radius:10px"/>
 
 </div>
 
-> I build things that work, look good, and solve real problems.
-> Currently studying AI & ML — obsessed with the intersection of
-> intelligent systems and clean software engineering.
+---
 
-## The Site
+## Overview
 
-This portfolio is a carefully crafted single-page site built with React + Vite, styled with hand-authored CSS and small, focused JS utilities. It ships an AMOLED-first dark theme, smooth scroll and reveal animations, responsive layouts for mobile and desktop, and no third-party UI templates — every pixel was a decision.
+Personal portfolio built with React + Vite. No UI templates. An AMOLED dark theme and a clean light mode, with preferences stored in localStorage.
 
-## What's Inside
+---
 
-<table>
-<tr>
-<td valign="top" width="50%">
+## Sections
 
-**About**
-A quick introduction — who I am, what I do, and what drives me.
+| Section | Description |
+|---|---|
+| **About** | ML profile, competitive coding record, and DevOps background |
+| **Skills** | Languages, frameworks, tools, and ML stack — grouped by category |
+| **Projects** | Four sprojects with live links, tech stack, and feature breakdown |
+| **Education** | B.E Computer Science (AI & ML) — Sahyadri College, 2023–2027 |
+| **Contact** | Working contact form + direct social links |
 
-**Skills**
-Technologies I actually use, grouped by category with visual indicators.
+---
 
-**Projects**
-Real things I built. Each card shows what it does, what it's built with, and links to live demo and source code.
+## Stack
 
-</td>
-<td valign="top" width="50%">
-
-**Education**
-My academic background in Computer Science with AI & ML specialization.
-
-**Contact**
-A working contact form and direct links. Reach out and it actually lands somewhere.
-
-**Theme Toggle**
-Switches between AMOLED dark and a clean light mode — preference saved to localStorage.
-
-</td>
-</tr>
-</table>
-
-## Built With
-
-**Core**
+**Frontend**
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Styling**
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**ML & Data**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189fdd?style=flat-square&logo=xgboost&logoColor=white)
+
+**DevOps & Cloud**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **Tooling**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## Run Locally
+---
 
+## Run Locally
 ```bash
-git clone https://github.com/yourusername/portfolio.git
+git clone https://github.com/Siddarthva/portfolio.git
 cd portfolio
 npm install
 npm run dev
 ```
 
-Open http://localhost:5173
+Opens at `http://localhost:5173`
 
-## Projects Worth Noting
-
-> ### CodeAtlas
-> Personal LeetCode tracker with analytics, streak tracking, topic breakdowns
-> and PDF report export. Zero backend — pure localStorage.
-> `React` `Chart.js` `localStorage` `No Backend`
-> [Live →](link) · [Source →](link)
-
-> ### Project Two
-> One sentence on what it does and why it matters.
-> `Tech` `Stack` `Here`
-> [Live →](link) · [Source →](link)
-
-> ### Project Three
-> One sentence on what it does and why it matters.
-> `Tech` `Stack` `Here`
-> [Live →](link) · [Source →](link)
+---
 
 ## Currently
 
-- 📚 Studying AI & ML at Sahyadri College of Engineering and Management
-- 🛠 Building projects at the intersection of software engineering and machine learning
-- 🔍 Open to internships, collaborations and interesting problems
+- Studying AI & ML at Sahyadri College of Engineering and Management (2023–2027)
+- Building at the intersection of software engineering and machine learning
+- Open to internships in SWE, ML, and MLOps roles
 
-## Let's Talk
+---
 
-Got a project idea, an internship offer, or just want to talk tech —
-I'm always open. Fastest ways to reach me:
+## Contact
 
-**Email:** siddharthacharyaa@gmail.com
-**LinkedIn:** https://linkedin.com/in/siddarth-v-acharya-a72247293
-**GitHub:** https://github.com/Siddarthva
-**LeetCode:** https://leetcode.com/u/sidarthvacharyaa/
+| | |
+|---|---|
+| Email | siddharthacharyaa@gmail.com |
+| LinkedIn | [Siddarth V Acharya](https://linkedin.com/in/siddarth-v-acharya-a72247293) |
+| GitHub | [Siddarthva](https://github.com/Siddarthva) |
+| LeetCode | [sidarthvacharyaa](https://leetcode.com/u/sidarthvacharyaa/) |
+
+---
 
 <div align="center">
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=yourusername&style=flat-square&color=00FF88&label=Profile+Views"/>
+<img src="https://komarev.com/ghpvc/?username=Siddarthva&style=flat-square&color=00C55E&label=Profile+Views"/>
 
 <br/><br/>
 
 <sub>Designed and built by Siddarth V Acharya — not from a template.</sub>
 
 </div>
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
