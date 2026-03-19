@@ -5,7 +5,7 @@ import './About.css';
 const storyBlocks = [
   { label: 'ML Profile', text: 'CS (AI & ML) undergrad with hands-on experience across Classical ML, XGBoost, Ensemble methods, and Deep Learning — currently working with 1D CNNs for signal and time-series data.' },
   { label: 'Problem Solving', text: 'Consistent competitive coder with 200+ LeetCode problems solved. Strongest in Dynamic Programming and Array patterns, actively expanding into Graphs, Tries, and Linked Lists.' },
-  { label: 'Mission', text: 'DevOps-aware ML engineer with hands-on experience in Docker, Jenkins, GitHub Actions, AWS, Azure, and modern deployment platforms like Vercel,Render and Netlify' },
+  { label: 'DevOps', text: 'DevOps-aware ML engineer with hands-on experience in Docker, Jenkins, GitHub Actions, AWS, Azure, and modern deployment platforms like Vercel,Render and Netlify' },
 ];
 
 const blockVariants = {
