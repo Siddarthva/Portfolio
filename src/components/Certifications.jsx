@@ -35,7 +35,7 @@ const Certifications = () => {
         <StaggerContainer className="certs-grid" stagger={0.06}>
           {certifications.map((cert, i) => (
             <StaggerItem key={i}>
-              <div className="cert-card glass-card">
+              <div className="cert-card">
                 <div className="cert-img">
                   <img src={cert.image} alt={cert.title} loading="lazy" />
                 </div>

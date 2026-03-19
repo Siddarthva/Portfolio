@@ -4,48 +4,16 @@
   align-items: center;
   justify-content: center;
   position: relative;
-  overflow: hidden;
-  padding: 100px 0 80px;
+  padding: 120px 0 80px;
 }
 
-/* --- BG orbs (FM drives parallax via style prop) --- */
-.hero-bg {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  overflow: hidden;
-}
-
-.orb {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(90px);
-  opacity: 0.25;
-  will-change: transform;
-}
-
-.orb-1 {
-  width: 420px;
-  height: 420px;
-  background: var(--accent);
-  top: 8%;
-  left: 8%;
-}
-
-.orb-2 {
-  width: 350px;
-  height: 350px;
-  background: var(--glow-1);
-  top: 55%;
-  right: 8%;
-}
-
+/* Remove floating orbs */
+.hero-bg,
+.orb,
+.orb-1,
+.orb-2,
 .orb-3 {
-  width: 300px;
-  height: 300px;
-  background: var(--accent-2);
-  bottom: 10%;
-  left: 35%;
+  display: none !important;
 }
 
 /* --- Grid --- */
@@ -56,27 +24,17 @@
   grid-template-columns: auto 1fr;
   align-items: center;
   gap: 4rem;
-  will-change: transform, opacity;
 }
 
 /* --- Avatar --- */
 .hero-avatar {
   position: relative;
-  width: 260px;
-  height: 260px;
+  width: 240px;
+  height: 240px;
   border-radius: 50%;
-  padding: 6px;
-  background: #000000;
-  border: 1px solid #00c85330;
-  box-shadow: 0 0 32px #00c85320;
-}
-
-[data-theme="light"] .hero-avatar {
-  border: 1px solid #00c85330;
-  box-shadow:
-    0 0 0 6px #00c85315,
-    0 0 0 14px #00c85315,
-    0 0 48px #00c85320;
+  padding: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
 }
 
 .hero-avatar img {
@@ -86,29 +44,9 @@
   border-radius: 50%;
 }
 
+/* Remove avatar glow */
 .avatar-glow {
-  position: absolute;
-  inset: -12px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(0, 200, 83, 0.25) 0%, transparent 70%);
-  opacity: 0.35;
-  filter: blur(28px);
-  z-index: -1;
-  animation: pulseGlow 3.5s ease-in-out infinite;
-}
-
-@keyframes pulseGlow {
-
-  0%,
-  100% {
-    opacity: 0.25;
-    transform: scale(1);
-  }
-
-  50% {
-    opacity: 0.45;
-    transform: scale(1.06);
-  }
+  display: none !important;
 }
 
 /* --- Text --- */
@@ -117,32 +55,35 @@
 }
 
 .hero-greeting {
-  font-size: 1.05rem;
-  color: #00c853;
+  font-size: 0.85rem;
+  color: var(--accent);
   font-weight: 500;
-  margin-bottom: 0.5rem;
-  letter-spacing: 1px;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
 .hero h1 {
-  font-size: 3.6rem;
-  font-weight: 700;
-  margin-bottom: 0.75rem;
-  color: var(--text-heading);
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  margin-bottom: 1.25rem;
+  color: var(--text);
 }
 
 .hero-role {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   color: var(--text-secondary);
   margin-bottom: 1.25rem;
-  font-weight: 500;
+  font-weight: 400;
+  line-height: 1.6;
 }
 
 .hero-tagline {
-  font-size: 1.1rem;
+  font-size: 1rem;
   color: var(--text-secondary);
-  max-width: 550px;
+  max-width: 520px;
   line-height: 1.8;
   margin-bottom: 2rem;
 }
@@ -155,47 +96,38 @@
 }
 
 .hero-cta .btn-primary {
-  background: #00c853;
-  color: #000000;
+  background: var(--accent);
+  color: #000;
   border: none;
-  font-weight: 700;
-}
-
-[data-theme="light"] .hero-cta .btn-primary {
-  background: #00c853;
-  color: #000000;
-  box-shadow: 0 4px 20px #00c85320;
+  font-weight: 600;
+  font-size: 0.85rem;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
 }
 
 .hero-cta .btn-primary:hover {
-  transform: translateY(-2px);
-  background: #00e676;
-}
-
-[data-theme="light"] .hero-cta .btn-primary:hover {
-  box-shadow: 0 8px 32px #00c85320;
+  opacity: 0.9;
 }
 
 .hero-cta .btn-outline {
   background: transparent;
-  border: 1px solid #ffffff20;
-  color: #f0f4ff;
-}
-
-[data-theme="light"] .hero-cta .btn-outline {
-  border: 1px solid #ffffff20;
-  color: #f0f4ff;
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.85rem;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
 }
 
 .hero-cta .btn-outline:hover {
-  border: 1px solid #ffffff35;
-  background: #ffffff08;
-  transform: translateY(-2px);
+  border-color: var(--text);
+  background: var(--surface);
 }
 
-[data-theme="light"] .hero-cta .btn-outline:hover {
-  border-color: #ffffff35;
-  background: #ffffff08;
+/* Hero divider */
+.hero-divider {
+  border: none;
+  border-top: 0.5px solid var(--border);
+  margin: 3rem 0;
 }
 
 /* --- Socials --- */
@@ -205,36 +137,22 @@
 }
 
 .hero-socials a {
-  width: 46px;
-  height: 46px;
+  width: 40px;
+  height: 40px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  background: #111111;
-  border: 1px solid #ffffff10;
-  color: #8892a4;
-  font-size: 1.3rem;
-  transition: all 0.3s ease;
-}
-
-[data-theme="light"] .hero-socials a {
-  border: 1px solid #ffffff10;
-  color: #8892a4;
-  background: #111111;
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  transition: border-color 0.2s ease, color 0.2s ease;
 }
 
 .hero-socials a:hover {
-  color: #00c853;
-  background: #1a1a1a;
-  border-color: transparent;
-  transform: translateY(-4px);
-  box-shadow: none;
-}
-
-[data-theme="light"] .hero-socials a:hover {
-  background: #1a1a1a;
-  color: #00c853;
+  color: var(--accent);
+  border-color: var(--accent);
 }
 
 /* --- Scroll indicator --- */
@@ -248,9 +166,11 @@
   flex-direction: column;
   align-items: center;
   gap: 0.4rem;
-  color: var(--text-muted);
+  color: var(--text-secondary);
   cursor: pointer;
-  transition: color 0.3s;
+  background: transparent;
+  border: none;
+  transition: color 0.2s ease;
 }
 
 .scroll-indicator:hover {
@@ -268,15 +188,8 @@
 }
 
 @keyframes bounce {
-
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(8px);
-  }
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
 }
 
 /* --- Responsive --- */
@@ -303,21 +216,14 @@
   }
 
   .hero-avatar {
-    width: 200px;
-    height: 200px;
+    width: 180px;
+    height: 180px;
   }
 }
 
 @media (max-width: 768px) {
   .hero {
-    padding: 80px 0 60px;
-  }
-
-  .hero h1 {
-    font-size: 2.4rem;
-  }
-
-  .hero-role {
-    font-size: 1rem;
+    padding: 90px 0 60px;
   }
 }
+

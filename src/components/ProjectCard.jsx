@@ -15,8 +15,14 @@ const ProjectCard = ({ project, index, onClick }) => {
         delay: index * 0.1,
         ease: [0.16, 1, 0.3, 1],
       }}
-      whileHover={{ scale: 1.03 }}
     >
+      {/* Mock browser bar */}
+      <div className="pcard-browser-bar">
+        <span className="browser-dot" />
+        <span className="browser-dot" />
+        <span className="browser-dot" />
+      </div>
+
       {/* Image area */}
       <div className="pcard-img-wrap">
         {project.image ? (
@@ -27,14 +33,14 @@ const ProjectCard = ({ project, index, onClick }) => {
           </div>
         )}
         <div className="pcard-img-overlay">
-          <span className="pcard-view-label font-accent">View Details</span>
+          <span className="pcard-view-label">View Details</span>
         </div>
       </div>
 
       {/* Card body */}
       <div className="pcard-body">
         <div className="pcard-meta">
-          <span className="pcard-status font-accent">{project.status}</span>
+          <span className="pcard-status">{project.status}</span>
         </div>
         <h3 className="pcard-title">{project.title}</h3>
         <p className="pcard-desc">{project.description}</p>
@@ -42,10 +48,10 @@ const ProjectCard = ({ project, index, onClick }) => {
         {/* Tech tags */}
         <div className="pcard-tags">
           {project.techStack.slice(0, 4).map((tech, i) => (
-            <span key={i} className="pcard-tag font-accent">{tech}</span>
+            <span key={i} className="pcard-tag">{tech}</span>
           ))}
           {project.techStack.length > 4 && (
-            <span className="pcard-tag pcard-tag-more font-accent">
+            <span className="pcard-tag pcard-tag-more">
               +{project.techStack.length - 4}
             </span>
           )}

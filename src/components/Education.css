@@ -1,32 +1,21 @@
 .education {
-  padding: 120px 0;
-  background: var(--bg-elevated);
-  /* AMOLED override for a premium look (local to this section) */
-  --edu-bg: #000000;
-  --edu-elev: #080808;
-  --edu-card: #0a0a0a;
-  --edu-border: #ffffff08;
-  --edu-accent: #00c853;
-  --edu-accent-2: #00e676;
-  --edu-gradient: linear-gradient(135deg, #00c853 0%, #00e676 100%);
-  --edu-pill: #00c85315;
-  background: linear-gradient(180deg, var(--edu-bg), var(--edu-elev));
+  padding: 6rem 0;
+  background: var(--bg);
 }
 
 .edu-header {
   text-align: center;
-  margin-bottom: 4rem;
+  margin-bottom: 3.5rem;
 }
 
-/* Step-by-step guide (top) */
+/* Step guide (top info bar) */
 .step-guide {
-  max-width: 1000px;
-  margin: 0 auto 2.5rem auto;
+  max-width: 900px;
+  margin: 0 auto 2.5rem;
   padding: 1rem 1.25rem;
   border-radius: 12px;
-  background: linear-gradient(180deg, #0a0a0a, #080808);
-  border: 1px solid #ffffff08;
-  box-shadow: 0 8px 32px #00000080;
+  background: var(--surface);
+  border: 0.5px solid var(--border);
 }
 
 .steps-row {
@@ -40,36 +29,38 @@
   display: flex;
   gap: 0.9rem;
   align-items: flex-start;
-  background: #0d0d0d;
+  background: var(--bg);
   padding: 0.9rem 1rem;
   border-radius: 10px;
-  border: 1px solid #ffffff08;
+  border: 0.5px solid var(--border);
   flex: 1 1 0;
 }
 
 .step-icon {
-  min-width: 44px;
-  height: 44px;
-  border-radius: 10px;
+  min-width: 40px;
+  height: 40px;
+  border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--edu-gradient);
-  color: #000000;
+  background: var(--accent);
+  color: #000;
   font-weight: 700;
-  box-shadow: 0 0 16px #00c85320;
 }
 
 .step-body h5 {
-  font-size: 0.95rem;
-  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.2rem;
 }
 
 .step-body p {
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   color: var(--text-secondary);
 }
 
+/* Timeline */
 .timeline {
   position: relative;
   max-width: 700px;
@@ -77,22 +68,20 @@
   padding-left: 50px;
 }
 
-/* Static track + animated progress fill */
 .timeline-track {
   position: absolute;
   left: 20px;
   top: 0;
   bottom: 0;
   width: 2px;
-  background: var(--edu-border);
+  background: var(--border);
   border-radius: 2px;
 }
 
 .timeline-progress {
   width: 100%;
-  background: var(--edu-gradient);
+  background: var(--accent);
   border-radius: 2px;
-  box-shadow: 0 0 8px #00c85366;
   will-change: height;
 }
 
@@ -105,26 +94,29 @@
   position: absolute;
   left: -50px;
   top: 0;
-  width: 40px;
-  height: 40px;
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
-  background: #00c853;
-  border: 2px solid #00c853;
+  background: var(--accent);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #000000;
-  font-size: 1rem;
+  color: #000;
+  font-size: 0.7rem;
   z-index: 1;
-  box-shadow: 0 0 8px #00c85366;
 }
 
 .timeline-card {
-  padding: 2.5rem;
-  background: #0a0a0a;
+  padding: 2rem;
+  background: var(--surface);
   border-radius: 12px;
-  border: 1px solid #ffffff08;
-  box-shadow: 0 8px 32px #00000080;
+  border: 0.5px solid var(--border);
+  margin-left: 2.5rem;
+  transition: border-color 0.2s ease;
+}
+
+.timeline-card:hover {
+  border-color: var(--accent);
 }
 
 .edu-top {
@@ -136,28 +128,30 @@
 }
 
 .edu-top h3 {
-  font-family: 'Inter', sans-serif;
-  font-size: 1.4rem;
+  font-size: 1.3rem;
   font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
 }
 
+/* IN PROGRESS badge */
 .edu-badge {
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 600;
-  padding: 0.3rem 0.9rem;
-  background: #00c85315;
-  color: var(--edu-accent);
-  border-radius: 20px;
-  letter-spacing: 1px;
+  padding: 0.2rem 0.65rem;
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 
 .edu-institution {
-  font-family: 'Inter', sans-serif;
-  font-size: 1.1rem;
-  font-weight: 500;
+  font-size: 1rem;
+  font-weight: 400;
   color: var(--text-secondary);
-  margin-bottom: 1.25rem;
+  margin-bottom: 1rem;
 }
 
 .edu-meta {
@@ -165,9 +159,9 @@
   gap: 1.5rem;
   flex-wrap: wrap;
   align-items: center;
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--edu-accent);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--accent);
 }
 
 .edu-meta span {
@@ -182,29 +176,29 @@
 
 @media (max-width: 768px) {
   .education {
-    padding: 80px 0;
+    padding: 4rem 0;
   }
 
   .timeline {
-    padding-left: 40px;
+    padding-left: 36px;
   }
 
   .timeline-track {
-    left: 15px;
+    left: 10px;
   }
 
   .timeline-dot {
-    left: -40px;
-    width: 32px;
-    height: 32px;
-    font-size: 0.85rem;
+    left: -36px;
+    width: 18px;
+    height: 18px;
   }
 
   .timeline-card {
-    padding: 1.5rem;
+    padding: 1.25rem;
+    margin-left: 1.5rem;
   }
 
   .edu-top h3 {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
   }
 }

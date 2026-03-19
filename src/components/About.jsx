@@ -30,7 +30,7 @@ const About = () => {
           {storyBlocks.map((block, i) => (
             <motion.div
               key={i}
-              className="about-block glass-card"
+              className="about-block"
               custom={i}
               initial="hidden"
               whileInView="visible"

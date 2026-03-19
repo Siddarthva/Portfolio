@@ -57,7 +57,7 @@ const Skills = () => {
         <StaggerContainer className="skills-grid" stagger={0.1}>
           {skillsData.map((cat, i) => (
             <StaggerItem key={i}>
-              <div className="skill-cat glass-card">
+              <div className="skill-cat">
                 <h3 className="cat-title font-accent">{cat.category}</h3>
                 <div className="skill-items">
                   {cat.skills.map((s, j) => (

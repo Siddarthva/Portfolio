@@ -17,6 +17,13 @@ const Contact = () => {
     setTimeout(() => setStatus(''), 3000);
   };
 
+  const socials = [
+    { href: 'https://github.com/Siddarthva', icon: <FaGithub />, label: 'GitHub', value: '@Siddarthva' },
+    { href: 'https://linkedin.com/in/siddarth-v-acharya-a72247293', icon: <FaLinkedin />, label: 'LinkedIn', value: 'Siddarth V Acharya' },
+    { href: 'mailto:siddharthacharyaa@gmail.com', icon: <FaEnvelope />, label: 'Email', value: 'siddharthacharyaa@gmail.com' },
+    { href: 'https://leetcode.com/u/sidarthvacharyaa/', icon: <SiLeetcode />, label: 'LeetCode', value: 'sidarthvacharyaa' },
+  ];
+
   return (
     <section id="contact" className="contact">
       <div className="container">
@@ -30,70 +37,47 @@ const Contact = () => {
         </Reveal>
 
         <div className="contact-grid">
-          {/* Info cards with stagger */}
+          {/* Social list */}
           <Reveal direction="left" delay={0.1}>
             <StaggerContainer className="contact-links" stagger={0.1}>
-              <StaggerItem>
-                <a href="https://github.com/Siddarthva" target="_blank" rel="noopener noreferrer" className="contact-card glass-card">
-                  <FaGithub className="contact-icon" />
-                  <div>
-                    <span className="contact-card-label font-accent">GitHub</span>
-                    <span className="contact-card-value">@Siddarthva</span>
-                  </div>
-                </a>
-              </StaggerItem>
-              <StaggerItem>
-                <a href="https://linkedin.com/in/siddarth-v-acharya-a72247293" target="_blank" rel="noopener noreferrer" className="contact-card glass-card">
-                  <FaLinkedin className="contact-icon" />
-                  <div>
-                    <span className="contact-card-label font-accent">LinkedIn</span>
-                    <span className="contact-card-value">Siddarth V Acharya</span>
-                  </div>
-                </a>
-              </StaggerItem>
-              <StaggerItem>
-                <a href="mailto:siddharthacharyaa@gmail.com" className="contact-card glass-card">
-                  <FaEnvelope className="contact-icon" />
-                  <div>
-                    <span className="contact-card-label font-accent">Email</span>
-                    <span className="contact-card-value">siddharthacharyaa@gmail.com</span>
-                  </div>
-                </a>
-              </StaggerItem>
-              <StaggerItem>
-                <a href="https://leetcode.com/u/sidarthvacharyaa/" target="_blank" rel="noopener noreferrer" className="contact-card glass-card">
-                  <SiLeetcode className="contact-icon" />
-                  <div>
-                    <span className="contact-card-label font-accent">LeetCode</span>
-                    <span className="contact-card-value">sidarthvacharyaa</span>
-                  </div>
-                </a>
-              </StaggerItem>
+              {socials.map(({ href, icon, label, value }) => (
+                <StaggerItem key={label}>
+                  <a href={href} target="_blank" rel="noopener noreferrer" className="contact-card">
+                    <div className="contact-icon-wrap">
+                      <span className="contact-icon">{icon}</span>
+                    </div>
+                    <div>
+                      <span className="contact-card-label">{label}</span>
+                      <span className="contact-card-value">{value}</span>
+                    </div>
+                  </a>
+                </StaggerItem>
+              ))}
             </StaggerContainer>
           </Reveal>
 
           {/* Form */}
           <Reveal direction="right" delay={0.2}>
-            <form className="contact-form glass-card" onSubmit={handleSubmit}>
+            <form className="contact-form" onSubmit={handleSubmit}>
               <div className="form-row">
-                <label htmlFor="name" className="font-accent">Name</label>
+                <label htmlFor="name">Name</label>
                 <input type="text" id="name" name="name" value={form.name}
                   onChange={handleChange} required placeholder="Your name" />
               </div>
               <div className="form-row">
-                <label htmlFor="email" className="font-accent">Email</label>
+                <label htmlFor="email">Email</label>
                 <input type="email" id="email" name="email" value={form.email}
                   onChange={handleChange} required placeholder="your.email@example.com" />
               </div>
               <div className="form-row">
-                <label htmlFor="message" className="font-accent">Message</label>
+                <label htmlFor="message">Message</label>
                 <textarea id="message" name="message" value={form.message}
                   onChange={handleChange} required rows="5" placeholder="Your message..." />
               </div>
-              <button type="submit" className="btn btn-primary">Send Message <FaPaperPlane /></button>
+              <button type="submit" className="form-submit">Send Message <FaPaperPlane /></button>
               {status && (
                 <motion.div
-                  className="form-status font-accent"
+                  className="form-status"
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3 }}
@@ -106,10 +90,10 @@ const Contact = () => {
         </div>
       </div>
 
-      <footer className="footer font-accent">
+      <footer className="footer">
         <p>&copy; 2026 Siddarth V Acharya. All rights reserved.</p>
       </footer>
-    </section >
+    </section>
   );
 };
 
