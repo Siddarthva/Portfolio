@@ -12,12 +12,13 @@ const projectsData = [
       'REST APIs for campaigns and users',
       'Reduced campaign creation steps by 40%',
     ],
-    image: '',
+    image: '/projects/udaan-preview.png',
     github: 'https://github.com/Siddarthva/Udaan',
     live: 'https://udaan-innovation-platform.vercel.app',
     status: 'Prototype',
     creator: 'Siddarth V A',
   },
+  /** 
   {
     id: 2,
     title: 'LifeBank – Blood Donation Platform',
@@ -36,6 +37,7 @@ const projectsData = [
     status: 'Prototype',
     creator: 'Siddarth V A',
   },
+  */
   {
     id: 3,
     title: 'Lend a Hand – Service Booking App',
@@ -133,7 +135,7 @@ const projectsData = [
   creator: 'Siddarth V A',
 },
 {
-  id: 8,
+  id: 2,
   title: 'CodeAtlas – LeetCode Tracker',
   description: 'A fully client-side LeetCode progression tracker with analytics, streaks, heatmaps, and PDF export. No backend. No signup. Just solve.',
   longDescription:
