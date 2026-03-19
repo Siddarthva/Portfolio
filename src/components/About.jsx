@@ -3,9 +3,9 @@ import Reveal from './Reveal';
 import './About.css';
 
 const storyBlocks = [
-  { label: 'Background', text: 'Motivated Computer Science (AI & ML) undergraduate with strong foundations in software development, full-stack engineering, and machine learning.' },
-  { label: 'Craft', text: 'Experienced in building scalable web applications, designing RESTful APIs, and implementing secure authentication systems.' },
-  { label: 'Mission', text: 'Actively seeking internship opportunities in software engineering and machine learning to create technology that makes a real difference.' },
+  { label: 'ML Profile', text: 'CS (AI & ML) undergrad with hands-on experience across Classical ML, XGBoost, Ensemble methods, and Deep Learning — currently working with 1D CNNs for signal and time-series data.' },
+  { label: 'Problem Solving', text: 'Consistent competitive coder with 200+ LeetCode problems solved. Strongest in Dynamic Programming and Array patterns, actively expanding into Graphs, Tries, and Linked Lists.' },
+  { label: 'Mission', text: 'DevOps-aware ML engineer with hands-on experience in Docker, Jenkins, GitHub Actions, AWS, Azure, and modern deployment platforms like Vercel,Render and Netlify' },
 ];
 
 const blockVariants = {
