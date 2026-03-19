@@ -110,7 +110,28 @@ const projectsData = [
     live: 'https://2048-game-umber-six.vercel.app/',
     status: 'Prototype',
     creator: 'Siddarth V A',
-  }
+  },
+  {
+  id: 7,
+  title: 'CipherVault – Password Manager',
+  description: 'A local-first, AES-encrypted desktop password manager built with Python and PyQt6. No cloud. No subscriptions. Fully offline.',
+  longDescription:
+    'CipherVault is a production-grade desktop password manager that keeps everything on your machine. Passwords are encrypted using AES-128 via Fernet with keys derived through PBKDF2-SHA256 at 480,000 iterations — meaning your master password is never stored anywhere. The app ships a clean monochrome UI built entirely in PyQt6 with a modular file structure across screens, dialogs, and widgets. Features include a built-in password generator, a Don\'t Forget notepad for recovery codes and reminders, auto-lock on idle, clipboard auto-clear, and one-click URL launching from any vault entry. Packaged as a standalone Windows .exe via PyInstaller — no Python installation required on the target machine.',
+  techStack: ['Python', 'PyQt6', 'SQLite', 'Cryptography', 'PyInstaller'],
+  features: [
+    'AES-128 encryption with PBKDF2-SHA256 key derivation (480k iterations)',
+    'Built-in password generator with length slider and character controls',
+    'Don\'t Forget notepad — pin recovery codes, keys, and reminders',
+    'Auto-lock after 5 minutes idle, clipboard clears after 30 seconds',
+    'One-click URL launch from any vault entry avatar',
+    'Packaged as standalone Windows .exe — no Python required',
+  ],
+  image: '',
+  github: 'https://github.com/Siddarthva/CipherVault',
+  live: 'https://github.com/Siddarthva/CipherVault/releases/tag/v1.0.0',
+  status: 'Stable',
+  creator: 'Siddarth V A',
+}
 ];
 
 export default projectsData;
