@@ -8,7 +8,7 @@
   margin-bottom: 3.5rem;
 }
 
-/* --- Two-column grid --- */
+/* Left = socials & right = mail */
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -16,7 +16,7 @@
   margin-bottom: 4rem;
 }
 
-/* --- Social list (no card wrapper) --- */
+/* --- link to my socials--- */
 .contact-links {
   display: flex;
   flex-direction: column;
@@ -77,7 +77,7 @@
   transition: color 0.2s ease;
 }
 
-/* --- Form --- */
+/* section to write mail  */
 .contact-form {
   display: flex;
   flex-direction: column;
@@ -155,7 +155,7 @@
   font-size: 0.88rem;
 }
 
-/* --- Footer --- */
+/* Footer  */
 .footer {
   margin-top: 4rem;
   padding: 2rem 0;
@@ -165,7 +165,7 @@
   font-size: 0.85rem;
 }
 
-/* --- Mobile --- */
+/* Mobile Version */
 @media (max-width: 768px) {
   .contact {
     padding: 4rem 0 0;

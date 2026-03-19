@@ -8,7 +8,6 @@
   margin-bottom: 3.5rem;
 }
 
-/* Narrative blocks */
 .about-blocks {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
