@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FaGithub, FaExternalLinkAlt, FaTimes } from 'react-icons/fa';
+import { FaGithub, FaTimes } from 'react-icons/fa';
 import './ProjectDetailsModal.css';
 
 const backdropVariants = {
@@ -148,20 +148,10 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
                   href={project.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="modal-btn modal-btn-outline"
+                  className="modal-btn modal-btn-primary"
                 >
-                  <FaGithub /> View Code
+                  <FaGithub /> GitHub Repo
                 </a>
-                {project.live && project.live !== '#' && (
-                  <a
-                    href={project.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="modal-btn modal-btn-primary"
-                  >
-                    <FaExternalLinkAlt /> Live Demo
-                  </a>
-                )}
               </div>
             </div>
           </motion.div>

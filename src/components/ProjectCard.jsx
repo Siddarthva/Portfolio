@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
+import { FaGithub } from 'react-icons/fa';
 import './ProjectCard.css';
 
 const ProjectCard = ({ project, index, onClick }) => {
@@ -67,18 +67,8 @@ const ProjectCard = ({ project, index, onClick }) => {
             onClick={(e) => e.stopPropagation()}
           >
             <FaGithub />
+            <span>GitHub Repo</span>
           </a>
-          {project.live && project.live !== '#' && (
-            <a
-              href={project.live}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="pcard-link"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <FaExternalLinkAlt />
-            </a>
-          )}
         </div>
       </div>
     </motion.div>
